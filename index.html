@@ -156,11 +156,41 @@ textarea:focus,input[type=text]:focus,input[type=number]:focus,input[type=month]
 .ubox{display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:6px;font-size:12.5px;color:var(--tx)}
 .ubox b{font:700 13px system-ui,sans-serif!important;letter-spacing:0!important;padding:0!important}.ubox .uin span{color:var(--mut);direction:ltr;display:inline-block}.ubox .ua{display:flex;gap:8px}.ubox .ua button{font-size:12px;padding:6px 12px;border-radius:14px;background:var(--tile);border:1px solid var(--bd)}
 .ugo{background:#fff!important;color:#1f1f1f;border:1px solid #dadce0!important;border-radius:20px;padding:8px 16px;font-size:13px;font-weight:700}
-.ustats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ustats div{background:var(--tile);border:1px solid var(--bd);border-radius:14px;padding:10px 6px;text-align:center}.ustats b{display:block;font-size:24px;color:var(--pri)}.ustats span{font-size:11.5px;color:var(--mut)}
+.ustats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.ustats div{background:var(--tile);border:1px solid var(--bd);border-radius:14px;padding:10px 6px;text-align:center}.ustats b{display:block;font-size:24px;color:var(--pri)}.ustats span{font-size:11.5px;color:var(--mut)}
 .utb{display:flex;flex-direction:column;gap:8px}.ur{background:var(--tile);border:1px solid var(--bd);border-radius:14px;padding:10px 12px}.un b{display:block;font-size:14px}.un span{direction:ltr;display:block;text-align:start;font-size:12.5px;color:var(--pri);word-break:break-all}
 .um{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;font-size:11.5px;color:var(--mut)}
 @media print{#lgmodal{display:none!important}}
+/* ===== SMART SWAP ===== */
+#swmodal{position:fixed;inset:0;background:rgba(5,15,35,.55);backdrop-filter:blur(3px);z-index:190;display:none;align-items:flex-end;justify-content:center}
+#swmodal.on{display:flex}
+#swmodal .swsheet{background:var(--card);color:var(--tx);width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:26px 26px 0 0;padding:14px 14px 26px;animation:up .25s ease both;box-shadow:0 -10px 40px rgba(0,0,0,.35)}
+.swhh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px}.swhh>button{width:38px;height:38px;border-radius:50%;padding:0;flex:none}
+#swhd{font-size:17px;line-height:1.5}#swhd small{font-size:13px;color:var(--mut)}
+.swcn{background:#ffd9a8;color:#7a3e00;border-radius:6px;padding:0 6px;font-size:12px;font-weight:800}
+.swk{display:inline-block;min-width:26px;text-align:center;border-radius:6px;padding:0 5px;font-weight:800;font-size:12.5px;border:1px solid rgba(0,0,0,.12)}
+.swk.D{background:#fff3b0;color:#000}.swk.E{background:#d9c8ff;color:#000}.swk.N{background:#26397a;color:#fff}.swk.OFF,.swk.{background:#fff;color:#444}.swk.AL{background:#9be0a8;color:#000}
+#swmodes{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.swm{flex:1 1 30%;border-radius:14px!important;padding:11px 8px!important;font-weight:800;background:var(--tile)!important;color:var(--tx)!important;border:1.5px solid var(--bd)!important}
+.swm.on{background:linear-gradient(135deg,#0f6fbf,#12a0b0)!important;color:#fff!important;border-color:transparent!important}
+#swman{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--mut);margin:4px 0 8px;padding-top:8px;border-top:1px dashed var(--bd)}
+#swman button{width:auto;padding:6px 12px;font-size:13px;border-radius:10px}
+.swsub{font-weight:800;margin:6px 2px}
+.swo{border:1.5px solid var(--bd);border-radius:16px;padding:10px 12px;margin:8px 0;background:var(--tile)}
+.swot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+.swsc{border-radius:20px;padding:2px 10px;font-weight:800;font-size:12.5px}.swsc.g{background:#e6f6ec;color:#137a3a}.swsc.a{background:#fff3d6;color:#8a5a00}.swsc.r{background:#fde2e2;color:#9b1c1c}
+.swtag{font-size:12px;background:#eef3fb;color:#2b4a7a;border-radius:20px;padding:2px 9px;font-weight:700}
+.swch{font-size:13.5px;line-height:1.9}
+.swp{font-size:12.5px;color:#137a3a;margin-top:4px}.swc{font-size:12.5px;color:#8a5a00;margin-top:2px}
+.swa{margin-top:8px;width:100%;border-radius:12px!important;padding:9px!important;font-weight:800;background:linear-gradient(135deg,#0f6fbf,#12a0b0)!important;color:#fff!important}
+.swrej,#swlog{margin-top:10px;font-size:13px;background:var(--tile);border-radius:12px;padding:8px 12px}.swrej summary,#swlog summary{cursor:pointer;font-weight:700}.swrej div,#swlog div{padding:3px 0;border-bottom:1px solid var(--bd)}
+.swclr{width:auto;margin-top:6px;padding:5px 12px;font-size:12px}
+#swtoast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(120px);z-index:230;background:#0a2a6e;color:#fff;border-radius:16px;padding:10px 14px;display:flex;gap:10px;align-items:center;max-width:92vw;font-size:13px;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:transform .3s}
+#swtoast.on{transform:translateX(-50%) translateY(0)}#swtoast button{width:auto;flex:none;background:#ffd166!important;color:#0a1f4a!important;border-radius:10px;padding:6px 10px;font-weight:800}
+@media print{#swmodal,#swtoast{display:none!important}}
+
 /* ===== HOME + RULEBOX ===== */
+.upl{background:#e6f6ec;color:#137a3a;border-radius:8px;padding:0 8px;font-weight:700}.uwb{background:#eef3fb;color:#3a5a8c;border-radius:8px;padding:0 8px}
+
 #home{position:fixed;inset:0;z-index:150;display:none;overflow:auto;background:radial-gradient(700px 500px at 100% 0%,rgba(18,194,216,.35),transparent 60%),radial-gradient(600px 500px at 0% 100%,rgba(43,108,255,.35),transparent 60%),linear-gradient(160deg,#06122b,#0a2a6e 60%,#0b4f7a)}
 #home.on{display:block}body.homeon{overflow:hidden}
 .hin{max-width:480px;margin:0 auto;padding:60px 22px 40px;text-align:center;color:#fff}
@@ -258,6 +288,8 @@ s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <button class="hbig" onclick="homeNew()"><b data-i="home_new"></b><small data-i="home_new_s"></small></button>
 <button class="hbig" onclick="homeOld()"><b data-i="home_old"></b><small data-i="home_old_s"></small></button>
 <div id="hold" style="display:none"><button class="hsm" onclick="homeArc()" data-i="home_arc"></button><button class="hsm" onclick="homeDev()" data-i="home_dev"></button></div></div></div>
+<div id="swmodal" class="noprint" onclick="if(event.target===this)swClose()"><div class="swsheet"><div class="swhh"><div id="swhd"></div><button onclick="swClose()" aria-label="close">✕</button></div>
+<div id="swmodes"></div><div id="swres"></div><div id="swman"></div><details id="swlog"></details></div></div><div id="swtoast" class="noprint"></div>
 <div id="shmodal" class="noprint" onclick="if(event.target===this)closeShare()"><div class="shsheet"><div class="shh"><b data-i="sh_title"></b><button onclick="closeShare()" aria-label="close">✕</button></div>
 <div class="shurl" id="shurl"></div>
 <div class="shgrid"><button onclick="shGo('wa')"><i style="background:#25D366">💬</i><span data-i="sh_wa"></span></button><button onclick="shGo('fb')"><i style="background:#1877f2;font:900 30px Georgia,serif">f</i><span data-i="sh_fb"></span></button><button onclick="shGo('ms')"><i style="background:linear-gradient(135deg,#00b2ff,#a334fa 60%,#ff5c87)">⚡</i><span data-i="sh_ms"></span></button><button onclick="shGo('tg')"><i style="background:#229ED9">✈️</i><span data-i="sh_tg"></span></button><button onclick="shGo('cp')"><i style="background:#64748b">🔗</i><span data-i="sh_cp"></span></button><button onclick="shGo('more')"><i style="background:linear-gradient(135deg,#0f6fbf,#12a0b0)">⤴</i><span data-i="sh_more"></span></button></div><div id="shok" class="shok"></div></div></div>
@@ -345,13 +377,13 @@ h_rec_hint:'اكتب بحرية — عربي / مصري / English. البرنا�
 ex_title:'📖 أمثلة على اللي البرنامج بيفهمه',
 ex:['نص الاستاف داي ورا بعض ثم نايت ورا بعض والنص التاني العكس (عشان النوم يتظبط)','لا يزيد اي ممرض عن 3 ايام عمل متتالية ولا عن 3 ايام راحة متتالية','النايت المتتالي ما يزيدش عن 3 ليالي','Ahmed ثلاث ارباع الشفتات نايت والباقي داي','Sara نايت بس  /  Omar داي بس  /  Mona مفيش نايت','كل الاستاف نص داي ونص نايت  /  كل الـ CN 60% داي','Ahmed 8 نايت والباقي داي','Sara 15 شفت  /  Omar زود شفتين  /  Mona ناقص شفت','الجمعة راحة للكل ما عدا Sara','Ahmed راحة يوم 5 و 10-12  /  Sara نايت يوم 20','الويك اند راحة لكل الـ SN-S1','Ahmed لازم يشتغل كل جمعة','المطلوب في الداي 15 يوم 10 و 11','النايت 12 كل جمعة','اونكول داي 2 ونايت 1','راحة يومين بعد النايت','اقل راحة يوم في الاسبوع  /  حد اقصى 5 شفتات في الاسبوع','اقل شغل يومين ورا بعض (مفيش يوم شغل لوحده)','توزيع النايت بالتساوي على الكل'],
 b_gen:'⚙️ إنشاء الروستر',b_blk:'🔀 تجميع الشفتات المتماثلة: تتابع الداي ثم تتابع النايت لكل ممرض',b_cnnoc:'👑 اشتراط CN أساسي في كل شفت (لا يُحتسب الأونكول)',b_hnm:'🅼 الـ HN: M كل أيام الشهر ما عدا الجمعة راحة، ومن غير أونكول (ولا يُحتسب من المطلوب)',b_print:'🖨 طباعة / حفظ PDF',b_copy:'📋 نسخ البيانات إلى Excel',
-h_tap:'اضغط على أي خانة في الروستر لتغييرها (D ← N ← فاضي). للـ PDF اختر "Save as PDF" من نافذة الطباعة.',
+h_tap:'💡 اضغط على أي خانة في الروستر: البرنامج يجيبلك مين ينفع يبدّل معاه أو ياخد مكانه لو عايز اوف — مترتبين بالأنسب ومن غير ما يكسر الضوابط. للـ PDF اختر "Save as PDF" من نافذة الطباعة.',
 alert_gen:'أنشئ الروستر الأول',alert_copied:'تم النسخ — الصقه في Excel',alert_file:'تعذر قراءة الملف',
 c_staff:'الاسم',c_role:'الوظيفة',r_cn_mark:'أول {0} أسماء = CN (Charge Nurse)',r_cn_min:'كل شيفت لازم فيه على الأقل {0} CN',r_cn_none:'مفيش شرط CN في الشيفتات',r_cn_who:'اتحددوا CN (Charge Nurse)',r_sn_who:'اتحددوا SN (Staff Nurse)',r_hn_who:'اتحددوا HN (Head Nurse)',r_cn_minD:'كل شيفت داي لازم فيه على الأقل {0} CN',r_cn_minN:'كل شيفت نايت لازم فيه على الأقل {0} CN',r_wkoff:'كل ممرض ياخد على الأقل {0} ويك اند (جمعة+سبت) راحة',r_minoffm:'على الأقل {0} أيام راحة في الشهر (الجدول بيدي {1})',w_minoffm:'طلب {0} أيام راحة بس الجدول بيدي {1} فقط',r_nodn:'مفيش داي بعد نايت علطول (متطبق تلقائيًا)',w_cn:'مفيش CN كفاية في {0} — الأيام: {1}',c_total:'الإجمالي',c_day:'Day',c_night:'Night',r_day:'Day',r_night:'Night',r_dayoc:'Day OC',r_nightoc:'Night OC',req:'المطلوب',
 w_short_d:'يوم {0}: نقص {1} في الداي',w_short_n:'يوم {0}: نقص {1} في النايت',oc_short_d:'يوم {0}: نقص أون كول {1} في الداي',oc_short_n:'يوم {0}: نقص أون كول {1} في النايت',
 w_work:'{0}: {1} شفتات متتالية (بسبب الأجازات/الطلبات)',w_off:'{0}: {1} أيام راحة متتالية (بسبب الأجازات/الطلبات)',
 w_bad:'رغبة غير مفهومة: {0}',w_amb:'اسم غير واضح ({0}) اكتب الاسم كامل أو الـ ID',w_nodays:'{0}: ما فهمتش الأيام',
-w_tail:'💡 زوّد عدد الشفتات أو التمريض لتغطية النقص.',w_title:'ملاحظات على التغطية',b_next:'التالي ←',l_shsys:'نظام الشفتات',l_hrs:'عدد الساعات المطلوب (0 = بالشفتات)',l_hrsu:'الساعات في',o_month:'الشهر',o_week:'الأسبوع',c_hrs:'ساعات',hrs_hint:'≈ {0} شفت لكل ممرض في الشهر ({1} ساعة)',w_hrs:'{0}: {1} ساعة بدل {2}',w_shmax:'{0}: {1} شفت (الحد الأقصى {2})',w_shmin:'{0}: {1} شفت (الحد الأدنى {2})',h_rbox:'⚙️ ضوابط سريعة (البرنامج يلتزم بيها بالظبط)',rb_mxw:'أيام العمل المتواصلة لا تزيد عن',rb_mxo:'أيام الراحة المتواصلة لا تزيد عن',rb_shmax:'عدد شفتات كل ممرض لا يزيد عن',rb_shmin:'عدد شفتات كل ممرض لا يقل عن',rb_days:'أيام',rb_shifts:'شفت',rb_none:'— بدون —',w_cap:'⚠️ المطلوب في الشهر {0} شفت، والممرضين بالساعات/الشفتات الحالية يغطوا {1} بس. علشان التغطية تكمل محتاج حوالي {2} شفت لكل ممرض (≈ {3} ساعة) — أو قلّل المطلوب في الشفت.',r_shmin:'أقل {0} شفت في الشهر',home_t:'أهلاً بيك في HORAS',home_s:'اختار هتبدأ إزاي',home_new:'➕ إنشاء روستر جديد',home_new_s:'ابدأ بكتابة أسماء الاستاف',home_old:'📂 رفع روستر قديم',home_old_s:'PDF · صورة · Excel · CSV',home_arc:'📦 من الروسترات المحفوظة',home_dev:'📱 تحميل من التليفون',home_btn:'الرئيسية',t_users:'المستخدمين',h_users:'👑 مستخدمي التطبيق',lg_title:'تسجيل الدخول',lg_why:'سجّل دخول بحساب جوجل عشان تستخدم التطبيق. بنستخدم اسمك وإيميلك بس لإدارة حسابك ومعرفة عدد مستخدمي التطبيق، ومش بنبيعهم ولا بنشاركهم مع حد. تقدر تحذف حسابك في أي وقت.',lg_wait:'جاري تسجيل الدخول…',lg_fail:'تعذر تسجيل الدخول — جرّب تاني',lg_neterr:'تعذر تحميل زر جوجل — اتأكد من النت',lg_priv:'🔒 سياسة الخصوصية',u_out:'تسجيل خروج',u_del:'حذف حسابي',u_delc:'حذف حسابك وإيميلك من سجل المستخدمين نهائيًا؟ (الروسترات المحفوظة على جهازك مش هتتمسح)',u_deld:'✅ تم حذف حسابك',u_signin:'تسجيل الدخول بجوجل',u_total:'إجمالي المستخدمين',u_today:'استخدموه النهارده',u_week:'آخر 7 أيام',u_refresh:'🔄 تحديث',u_export:'⬇ تصدير Excel',u_name:'الاسم',u_email:'الإيميل',u_first:'أول دخول',u_last:'آخر استخدام',u_count:'مرات الاستخدام',u_err:'تعذر تحميل المستخدمين',u_none:'لسه مفيش مستخدمين.',u_load:'جاري التحميل…',u_nokv:'لازم تربط KV بالـ worker الأول (الخطوات اللي بعتهالك).',t_arc:'المحفوظة',h_arc:'📦 الروسترات المحفوظة',h_arc_hint:'احفظ أي روستر هنا وارجعله في أي وقت بضغطة — من غير ما ترفعه أو تقراه تاني. المحفوظات موجودة على الجهاز ده بس.',b_arcsave:'💾 حفظ الروستر الحالي',b_arcnew:'📦 نقل الروستر للمحفوظة والبدء من جديد',arc_open:'📂 فتح',arc_empty:'لسه مفيش روسترات محفوظة.',arc_none:'مفيش روستر حالي عشان يتحفظ.',arc_saved:'✅ اتحفظ في المحفوظة',arc_cnew:'هيتحفظ الروستر الحالي في «المحفوظة» وبعدها يتمسح عشان تبدأ روستر جديد. تكمل؟',arc_copen:'فتح الروستر ده؟ الروستر الحالي هيتحفظ تلقائيًا في المحفوظة الأول.',arc_cdel:'حذف الروستر ده من المحفوظة نهائيًا؟',arc_ren:'اسم الروستر:',arc_full:'مساحة الحفظ على الجهاز امتلأت — احذف روسترات قديمة من المحفوظة.',arc_n:'ممرض',arc_dup:'الروستر ده محفوظ قبل كده.',sh_title:'مشاركة التطبيق',sh_msg:'جرّب تطبيق HORAS لعمل روستر التمريض بسهولة وبالذكاء الاصطناعي 🩺',sh_wa:'واتساب',sh_fb:'فيسبوك',sh_ms:'ماسنجر',sh_tg:'تيليجرام',sh_cp:'نسخ الرابط',sh_more:'المزيد',sh_ok:'✅ تم نسخ الرابط',sh_btn:'⤴ شارك التطبيق',sh_close:'إغلاق',ws_star:'* نوع الشفت فقط، مع راحة بين الشغل حسب القاعدة',w_ok:'✅ التغطية كاملة.',
+w_tail:'💡 زوّد عدد الشفتات أو التمريض لتغطية النقص.',w_title:'ملاحظات على التغطية',b_next:'التالي ←',l_shsys:'نظام الشفتات',l_hrs:'عدد الساعات المطلوب (0 = بالشفتات)',l_hrsu:'الساعات في',o_month:'الشهر',o_week:'الأسبوع',c_hrs:'ساعات',hrs_hint:'≈ {0} شفت لكل ممرض في الشهر ({1} ساعة)',w_hrs:'{0}: {1} ساعة بدل {2}',w_shmax:'{0}: {1} شفت (الحد الأقصى {2})',w_shmin:'{0}: {1} شفت (الحد الأدنى {2})',h_rbox:'⚙️ ضوابط سريعة (البرنامج يلتزم بيها بالظبط)',rb_mxw:'أيام العمل المتواصلة لا تزيد عن',rb_mxo:'أيام الراحة المتواصلة لا تزيد عن',rb_shmax:'عدد شفتات كل ممرض لا يزيد عن',rb_shmin:'عدد شفتات كل ممرض لا يقل عن',rb_days:'أيام',rb_shifts:'شفت',rb_none:'— بدون —',u_play:'نزّلوه من جوجل بلاي',u_web:'الموقع',u_src:'المصدر',w_cap:'⚠️ المطلوب في الشهر {0} شفت، والممرضين بالساعات/الشفتات الحالية يغطوا {1} بس. علشان التغطية تكمل محتاج حوالي {2} شفت لكل ممرض (≈ {3} ساعة) — أو قلّل المطلوب في الشفت.',r_shmin:'أقل {0} شفت في الشهر',home_t:'أهلاً بيك في HORAS',home_s:'اختار هتبدأ إزاي',home_new:'➕ إنشاء روستر جديد',home_new_s:'ابدأ بكتابة أسماء الاستاف',home_old:'📂 رفع روستر قديم',home_old_s:'PDF · صورة · Excel · CSV',home_arc:'📦 من الروسترات المحفوظة',home_dev:'📱 تحميل من التليفون',home_btn:'الرئيسية',t_users:'المستخدمين',h_users:'👑 مستخدمي التطبيق',lg_title:'تسجيل الدخول',lg_why:'سجّل دخول بحساب جوجل عشان تستخدم التطبيق. بنستخدم اسمك وإيميلك بس لإدارة حسابك ومعرفة عدد مستخدمي التطبيق، ومش بنبيعهم ولا بنشاركهم مع حد. تقدر تحذف حسابك في أي وقت.',lg_wait:'جاري تسجيل الدخول…',lg_fail:'تعذر تسجيل الدخول — جرّب تاني',lg_neterr:'تعذر تحميل زر جوجل — اتأكد من النت',lg_priv:'🔒 سياسة الخصوصية',u_out:'تسجيل خروج',u_del:'حذف حسابي',u_delc:'حذف حسابك وإيميلك من سجل المستخدمين نهائيًا؟ (الروسترات المحفوظة على جهازك مش هتتمسح)',u_deld:'✅ تم حذف حسابك',u_signin:'تسجيل الدخول بجوجل',u_total:'إجمالي المستخدمين',u_today:'استخدموه النهارده',u_week:'آخر 7 أيام',u_refresh:'🔄 تحديث',u_export:'⬇ تصدير Excel',u_name:'الاسم',u_email:'الإيميل',u_first:'أول دخول',u_last:'آخر استخدام',u_count:'مرات الاستخدام',u_err:'تعذر تحميل المستخدمين',u_none:'لسه مفيش مستخدمين.',u_load:'جاري التحميل…',u_nokv:'لازم تربط KV بالـ worker الأول (الخطوات اللي بعتهالك).',t_arc:'المحفوظة',h_arc:'📦 الروسترات المحفوظة',h_arc_hint:'احفظ أي روستر هنا وارجعله في أي وقت بضغطة — من غير ما ترفعه أو تقراه تاني. المحفوظات موجودة على الجهاز ده بس.',b_arcsave:'💾 حفظ الروستر الحالي',b_arcnew:'📦 نقل الروستر للمحفوظة والبدء من جديد',arc_open:'📂 فتح',arc_empty:'لسه مفيش روسترات محفوظة.',arc_none:'مفيش روستر حالي عشان يتحفظ.',arc_saved:'✅ اتحفظ في المحفوظة',arc_cnew:'هيتحفظ الروستر الحالي في «المحفوظة» وبعدها يتمسح عشان تبدأ روستر جديد. تكمل؟',arc_copen:'فتح الروستر ده؟ الروستر الحالي هيتحفظ تلقائيًا في المحفوظة الأول.',arc_cdel:'حذف الروستر ده من المحفوظة نهائيًا؟',arc_ren:'اسم الروستر:',arc_full:'مساحة الحفظ على الجهاز امتلأت — احذف روسترات قديمة من المحفوظة.',arc_n:'ممرض',arc_dup:'الروستر ده محفوظ قبل كده.',sh_title:'مشاركة التطبيق',sh_msg:'جرّب تطبيق HORAS لعمل روستر التمريض بسهولة وبالذكاء الاصطناعي 🩺',sh_wa:'واتساب',sh_fb:'فيسبوك',sh_ms:'ماسنجر',sh_tg:'تيليجرام',sh_cp:'نسخ الرابط',sh_more:'المزيد',sh_ok:'✅ تم نسخ الرابط',sh_btn:'⤴ شارك التطبيق',sh_close:'إغلاق',ws_star:'* نوع الشفت فقط، مع راحة بين الشغل حسب القاعدة',w_ok:'✅ التغطية كاملة.',
 i_ovr:'ℹ️ ضوابط الهيد نرس قدّمت على الطلبات دي (اتلغت أيامها): {0}',
 ws_title:'اللي اتفهم من الطلبات (راجعها):',ws_soft:'(نوع الشفت فقط، مع يوم راحة بين الشغل حسب القاعدة)',ws_guess:'⚠️ خمّنت الاسم: {0} (راجعه)',
 rs_title:'اللي اتفهم من ضوابط الهيد نرس:',us_title:'⚠️ جمل مش مفهومة (اكتبها بشكل تاني):',
@@ -383,13 +415,13 @@ h_rec_hint:'Write freely — Arabic / Egyptian / English. The program understand
 ex_title:'📖 Examples of what it understands',
 ex:['Half the staff days in a row then nights in a row; the other half the reverse','No nurse may work more than 3 consecutive days nor rest more than 3 consecutive days','Max 3 consecutive nights','Ahmed three quarters nights and the rest days','Sara night only  /  Omar day only  /  Mona no nights','All staff half day half night  /  All CN 60% day','Ahmed 8 nights and the rest days','Sara 15 shifts  /  Omar 2 extra shifts  /  Mona 1 less shift','Friday off for everyone except Sara','Ahmed off on day 5 and 10-12  /  Sara night on day 20','Weekends off for all SN-S1','Ahmed must work every Friday','Day shift needs 15 on days 10 and 11','Night needs 12 every Friday','On call day 2 and night 1','2 days off after nights','At least 1 day off per week  /  max 5 shifts per week','Minimum 2 consecutive working days (no isolated work day)','Distribute nights evenly for everyone'],
 b_gen:'⚙️ Generate roster',b_blk:'🔀 Shift clustering: group each nurse\'s days together and nights together',b_cnnoc:'👑 Require a primary CN per shift (on-call excluded)',b_hnm:'🅼 HN: M every day except Fridays off, no on-call (not counted in staffing)',b_print:'🖨 Print / Save as PDF',b_copy:'📋 Copy data to Excel',
-h_tap:'Tap any cell in the roster to change it (D → N → empty). For PDF choose "Save as PDF" in the print dialog.',
+h_tap:'💡 Tap any roster cell: the app finds who can swap with this nurse or cover a day off — ranked by best fit, without breaking the rules. For PDF choose "Save as PDF" in the print dialog.',
 alert_gen:'Generate the roster first',alert_copied:'Copied — paste into Excel',alert_file:'Could not read the file',
 c_staff:'Staff',c_role:'Role',r_cn_mark:'First {0} names = CN (Charge Nurse)',r_cn_min:'Every shift needs at least {0} CN',r_cn_none:'No CN requirement per shift',r_cn_who:'set as CN (Charge Nurse)',r_sn_who:'set as SN (Staff Nurse)',r_hn_who:'set as HN (Head Nurse)',r_cn_minD:'Every day shift needs at least {0} CN',r_cn_minN:'Every night shift needs at least {0} CN',r_wkoff:'Everyone gets at least {0} weekend(s) off (Fri+Sat)',r_minoffm:'At least {0} days off per month (roster gives {1})',w_minoffm:'Asked for {0} days off but the roster gives only {1}',r_nodn:'No day shift right after a night (applied automatically)',w_cn:'Not enough CN on {0} shifts — days: {1}',c_total:'Total',c_day:'D',c_night:'N',r_day:'Day',r_night:'Night',r_dayoc:'Day OC',r_nightoc:'Night OC',req:'req',
 w_short_d:'Day {0}: short by {1} on Day shift',w_short_n:'Day {0}: short by {1} on Night shift',oc_short_d:'Day {0}: OC short by {1} on Day shift',oc_short_n:'Day {0}: OC short by {1} on Night shift',
 w_work:'{0}: {1} consecutive shifts (due to leave/requests)',w_off:'{0}: {1} consecutive rest days (due to leave/requests)',
 w_bad:'Request not understood: {0}',w_amb:'Ambiguous name ({0}) write the full name or ID',w_nodays:'{0}: could not understand the days',
-w_tail:'💡 Increase shifts or staff to cover the gaps.',w_title:'Coverage notes',b_next:'Next →',l_shsys:'Shift system',l_hrs:'Required hours (0 = use shifts)',l_hrsu:'Hours per',o_month:'Month',o_week:'Week',c_hrs:'Hours',hrs_hint:'≈ {0} shifts per nurse per month ({1} h)',w_hrs:'{0}: {1} h instead of {2}',w_shmax:'{0}: {1} shifts (max {2})',w_shmin:'{0}: {1} shifts (min {2})',h_rbox:'⚙️ Quick rules (applied exactly)',rb_mxw:'Consecutive work days at most',rb_mxo:'Consecutive rest days at most',rb_shmax:'Shifts per nurse at most',rb_shmin:'Shifts per nurse at least',rb_days:'days',rb_shifts:'shifts',rb_none:'— none —',w_cap:'⚠️ The month needs {0} shifts but the staff can cover only {1} with the current hours/shifts. Full coverage needs about {2} shifts per nurse (≈ {3} h) — or lower the per-shift requirement.',r_shmin:'Min {0} shifts per month',home_t:'Welcome to HORAS',home_s:'How do you want to start?',home_new:'➕ Create a new roster',home_new_s:'Start by entering staff names',home_old:'📂 Upload an old roster',home_old_s:'PDF · photo · Excel · CSV',home_arc:'📦 From saved rosters',home_dev:'📱 From this phone',home_btn:'Home',t_users:'Users',h_users:'👑 App Users',lg_title:'Sign in',lg_why:'Sign in with Google to use the app. We use only your name and email to manage your account and count the app users — we never sell or share them. You can delete your account at any time.',lg_wait:'Signing in…',lg_fail:'Sign-in failed — try again',lg_neterr:'Could not load the Google button — check your connection',lg_priv:'🔒 Privacy policy',u_out:'Sign out',u_del:'Delete my account',u_delc:'Permanently delete your account and email from the users list? (Rosters saved on this device are kept)',u_deld:'✅ Your account was deleted',u_signin:'Sign in with Google',u_total:'Total users',u_today:'Active today',u_week:'Last 7 days',u_refresh:'🔄 Refresh',u_export:'⬇ Export Excel',u_name:'Name',u_email:'Email',u_first:'First sign-in',u_last:'Last use',u_count:'Uses',u_err:'Could not load users',u_none:'No users yet.',u_load:'Loading…',u_nokv:'Bind KV to the worker first (see the steps).',t_arc:'Saved',h_arc:'📦 Saved Rosters',h_arc_hint:'Save any roster here and reopen it any time with one tap — no re-uploading or re-reading. Saved rosters live on this device only.',b_arcsave:'💾 Save current roster',b_arcnew:'📦 Move roster to Saved and start over',arc_open:'📂 Open',arc_empty:'No saved rosters yet.',arc_none:'There is no current roster to save.',arc_saved:'✅ Saved',arc_cnew:'The current roster will be saved to «Saved» and then cleared so you can start a new one. Continue?',arc_copen:'Open this roster? The current one will be saved to «Saved» first.',arc_cdel:'Delete this roster from Saved permanently?',arc_ren:'Roster name:',arc_full:'Device storage is full — delete old rosters from Saved.',arc_n:'nurses',arc_dup:'This roster is already saved.',sh_title:'Share the app',sh_msg:'Try HORAS — build nursing rosters easily with AI 🩺',sh_wa:'WhatsApp',sh_fb:'Facebook',sh_ms:'Messenger',sh_tg:'Telegram',sh_cp:'Copy link',sh_more:'More',sh_ok:'✅ Link copied',sh_btn:'⤴ Share the app',sh_close:'Close',ws_star:'* shift type only, with rest between work per the rule',w_ok:'✅ Coverage is complete.',
+w_tail:'💡 Increase shifts or staff to cover the gaps.',w_title:'Coverage notes',b_next:'Next →',l_shsys:'Shift system',l_hrs:'Required hours (0 = use shifts)',l_hrsu:'Hours per',o_month:'Month',o_week:'Week',c_hrs:'Hours',hrs_hint:'≈ {0} shifts per nurse per month ({1} h)',w_hrs:'{0}: {1} h instead of {2}',w_shmax:'{0}: {1} shifts (max {2})',w_shmin:'{0}: {1} shifts (min {2})',h_rbox:'⚙️ Quick rules (applied exactly)',rb_mxw:'Consecutive work days at most',rb_mxo:'Consecutive rest days at most',rb_shmax:'Shifts per nurse at most',rb_shmin:'Shifts per nurse at least',rb_days:'days',rb_shifts:'shifts',rb_none:'— none —',u_play:'From Google Play',u_web:'Website',u_src:'Source',w_cap:'⚠️ The month needs {0} shifts but the staff can cover only {1} with the current hours/shifts. Full coverage needs about {2} shifts per nurse (≈ {3} h) — or lower the per-shift requirement.',r_shmin:'Min {0} shifts per month',home_t:'Welcome to HORAS',home_s:'How do you want to start?',home_new:'➕ Create a new roster',home_new_s:'Start by entering staff names',home_old:'📂 Upload an old roster',home_old_s:'PDF · photo · Excel · CSV',home_arc:'📦 From saved rosters',home_dev:'📱 From this phone',home_btn:'Home',t_users:'Users',h_users:'👑 App Users',lg_title:'Sign in',lg_why:'Sign in with Google to use the app. We use only your name and email to manage your account and count the app users — we never sell or share them. You can delete your account at any time.',lg_wait:'Signing in…',lg_fail:'Sign-in failed — try again',lg_neterr:'Could not load the Google button — check your connection',lg_priv:'🔒 Privacy policy',u_out:'Sign out',u_del:'Delete my account',u_delc:'Permanently delete your account and email from the users list? (Rosters saved on this device are kept)',u_deld:'✅ Your account was deleted',u_signin:'Sign in with Google',u_total:'Total users',u_today:'Active today',u_week:'Last 7 days',u_refresh:'🔄 Refresh',u_export:'⬇ Export Excel',u_name:'Name',u_email:'Email',u_first:'First sign-in',u_last:'Last use',u_count:'Uses',u_err:'Could not load users',u_none:'No users yet.',u_load:'Loading…',u_nokv:'Bind KV to the worker first (see the steps).',t_arc:'Saved',h_arc:'📦 Saved Rosters',h_arc_hint:'Save any roster here and reopen it any time with one tap — no re-uploading or re-reading. Saved rosters live on this device only.',b_arcsave:'💾 Save current roster',b_arcnew:'📦 Move roster to Saved and start over',arc_open:'📂 Open',arc_empty:'No saved rosters yet.',arc_none:'There is no current roster to save.',arc_saved:'✅ Saved',arc_cnew:'The current roster will be saved to «Saved» and then cleared so you can start a new one. Continue?',arc_copen:'Open this roster? The current one will be saved to «Saved» first.',arc_cdel:'Delete this roster from Saved permanently?',arc_ren:'Roster name:',arc_full:'Device storage is full — delete old rosters from Saved.',arc_n:'nurses',arc_dup:'This roster is already saved.',sh_title:'Share the app',sh_msg:'Try HORAS — build nursing rosters easily with AI 🩺',sh_wa:'WhatsApp',sh_fb:'Facebook',sh_ms:'Messenger',sh_tg:'Telegram',sh_cp:'Copy link',sh_more:'More',sh_ok:'✅ Link copied',sh_btn:'⤴ Share the app',sh_close:'Close',ws_star:'* shift type only, with rest between work per the rule',w_ok:'✅ Coverage is complete.',
 i_ovr:'ℹ️ Head nurse rules took priority over these requests (days removed): {0}',
 ws_title:'Understood from staff requests (please review):',ws_soft:'(shift type only, with rest days between work per the rule)',ws_guess:'⚠️ Guessed the name: {0} (please check)',
 rs_title:'Understood from head nurse recommendations:',us_title:'⚠️ Sentences not understood (rephrase them):',
@@ -1207,7 +1239,7 @@ for(let d=0;d<days;d++){const w=new Date(Y,M-1,d+DOFF+1).getDay();h+=`<th class=
 h+=TCOLS().map(([k,l])=>`<th class="tot" rowspan=2>${l}</th>`).join('')+'</tr><tr>';
 for(let d=0;d<days;d++){const w=new Date(Y,M-1,d+DOFF+1).getDay();h+=`<th class="${w==5?'we':''}">${DOW[w]}</th>`}h+='</tr>';
 nurses.forEach((n,i)=>{const c=cnts(i);h+=`<tr><td class="nm" style="background:hsl(${(i*137.5)%360},70%,80%)">${i+1}. ${n.name}</td><td class="rl${CNI[i]?' cnr':''}">${role(i)}</td>`;if(sid)h+=`<td>${n.id}</td>`;
-R[i].forEach((s,d)=>{h+=`<td class="c ${kind(i,d)||'OFF'}" onclick="tg(${i},${d+DOFF})">${lbl(i,d)}${OC[i]&&OC[i][d]&&(s=='D'||s=='N')?'·OC':''}</td>`});
+R[i].forEach((s,d)=>{h+=`<td class="c ${kind(i,d)||'OFF'}" onclick="swOpen(${i},${d+DOFF})">${lbl(i,d)}${OC[i]&&OC[i][d]&&(s=='D'||s=='N')?'·OC':''}</td>`});
 h+=TCOLS().map(([k])=>`<td class="tot">${c[k]}</td>`).join('')+'</tr>'});
 const rows=SROWS();
 if(WK.length){const sp=2+(sid?1:0)+days+TCOLS().length;h+=`<tr><td colspan="${sp}" class="nm" style="background:#ddd;text-align:center;font-weight:700">${AR_()?'العمال — Workers':'Workers'}</td></tr>`;
@@ -1323,8 +1355,9 @@ function loadGIS(cb){if(window.google&&google.accounts&&google.accounts.id){cb()
 function openLogin(after){_after=after||null;$('lgmodal').classList.add('on');$('lgmodal').classList.toggle('force',needLogin());$('lgmsg').textContent='';loadGIS(()=>{try{if(!_gis){google.accounts.id.initialize({client_id:GCID,callback:onCred,ux_mode:'popup',auto_select:false});_gis=true}$('gbtn').innerHTML='';google.accounts.id.renderButton($('gbtn'),{theme:'filled_blue',size:'large',shape:'pill',text:'continue_with',locale:LANG=='ar'?'ar':'en',width:280})}catch(e){$('lgmsg').textContent=t('lg_neterr')}})}
 function closeLogin(){if(needLogin())return;$('lgmodal').classList.remove('on')}
 async function api(body){const r=await fetch(AIURL(),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let j={};try{j=await r.json()}catch(e){}if(!r.ok){const er=new Error(j.error||('http '+r.status));er.st=r.status;throw er}return j}
-async function onCred(r){$('lgmsg').innerHTML='<span class="sp"></span>'+t('lg_wait');try{const j=await api({task:'login',credential:r.credential});SESS={tok:j.tok,exp:j.exp,email:j.email,name:j.name,admin:!!j.admin,pd:new Date().toDateString()};saveSess();$('lgmodal').classList.remove('on','force');renderUser();const f=_after;_after=null;if(f)f()}catch(e){$('lgmsg').textContent=t('lg_fail')+' ('+(e.message||e)+')'}}
-function pingUse(){if(!signedIn()||!AIURL())return;const d=new Date().toDateString();if(SESS.pd===d)return;SESS.pd=d;saveSess();api({task:'ping',tok:SESS.tok}).then(j=>{if(typeof j.admin=='boolean'&&j.admin!==SESS.admin){SESS.admin=j.admin;saveSess();renderUser()}}).catch(e=>{if(e.st==401)logout()})}
+async function onCred(r){$('lgmsg').innerHTML='<span class="sp"></span>'+t('lg_wait');try{const j=await api({task:'login',credential:r.credential,src:SRC});SESS={tok:j.tok,exp:j.exp,email:j.email,name:j.name,admin:!!j.admin,pd:new Date().toDateString()};saveSess();$('lgmodal').classList.remove('on','force');renderUser();const f=_after;_after=null;if(f)f()}catch(e){$('lgmsg').textContent=t('lg_fail')+' ('+(e.message||e)+')'}}
+const SRC=(()=>{try{if(/^android-app:\/\/com\.horas\.nurseroster/.test(document.referrer||'')){if(localStorage.getItem('nsl_src')!=='play'){localStorage.setItem('nsl_src','play');localStorage.setItem('nsl_src_new','1')}}return localStorage.getItem('nsl_src')||'web'}catch(e){return 'web'}})();
+function pingUse(){if(!signedIn()||!AIURL())return;const d=new Date().toDateString();let nw=false;try{nw=localStorage.getItem('nsl_src_new')==='1'}catch(e){}if(SESS.pd===d&&!nw)return;SESS.pd=d;saveSess();api({task:'ping',tok:SESS.tok,src:SRC}).then(x=>{try{localStorage.removeItem('nsl_src_new')}catch(e){}return x}).then(j=>{if(typeof j.admin=='boolean'&&j.admin!==SESS.admin){SESS.admin=j.admin;saveSess();renderUser()}}).catch(e=>{if(e.st==401)logout()})}
 function logout(){SESS=null;saveSess();try{window.google&&google.accounts&&google.accounts.id.disableAutoSelect()}catch(e){}renderUser();if(localStorage.getItem('nsl_tab')==='u')showTab('n');if(needLogin())openLogin()}
 async function deleteAccount(){if(!signedIn()||!confirm(t('u_delc')))return;try{await api({task:'delete',tok:SESS.tok});logout();alert(t('u_deld'))}catch(e){alert(t('u_err')+' ('+e.message+')')}}
 function renderUser(){const b=$('ubox');if(!b)return;$('tabU').style.display=signedIn()&&SESS.admin?'':'none';
@@ -1335,10 +1368,10 @@ let USERS=[];
 async function loadUsers(){const el=$('ulist');if(!signedIn()){openLogin(loadUsers);return}el.innerHTML='<div class="hint"><span class="sp"></span>'+t('u_load')+'</div>';
 try{const j=await api({task:'users',tok:SESS.tok});USERS=j.users||[];renderUsers()}catch(e){el.innerHTML='<div class="wbox warnc">'+(e.message=='nokv'?t('u_nokv'):t('u_err')+' ('+e.message+')')+'</div>';if(e.st==403){SESS.admin=false;saveSess();renderUser()}}}
 function renderUsers(){const loc=LANG=='ar'?'ar-EG':'en-GB',now=Date.now(),day0=new Date().setHours(0,0,0,0);const fd=x=>x?new Date(x).toLocaleDateString(loc):'',ft=x=>x?new Date(x).toLocaleString(loc,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';const esc=v=>String(v||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const tod=USERS.filter(u=>u.l>=day0).length,wk=USERS.filter(u=>u.l>=now-7*864e5).length;
-$('ustats').innerHTML=[['u_total',USERS.length],['u_today',tod],['u_week',wk]].map(([k,v])=>'<div><b>'+v+'</b><span>'+t(k)+'</span></div>').join('');
-$('ulist').innerHTML=USERS.length?'<div class="utb">'+USERS.map((u,i)=>'<div class="ur"><div class="un"><b>'+(i+1)+'. '+esc(u.n||'—')+'</b><span>'+esc(u.email)+'</span></div><div class="um"><span>🆕 '+fd(u.f)+'</span><span>🕒 '+ft(u.l)+'</span><span>🔁 '+(u.c||0)+'</span></div></div>').join('')+'</div>':'<div class="hint" style="text-align:center;padding:16px">'+t('u_none')+'</div>'}
-function exportUsers(){if(!USERS.length)return;const loc='en-GB',q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';const rows=[[t('u_name'),t('u_email'),t('u_first'),t('u_last'),t('u_count')]].concat(USERS.map(u=>[u.n||'',u.email,u.f?new Date(u.f).toLocaleString(loc):'',u.l?new Date(u.l).toLocaleString(loc):'',u.c||0]));
+const tod=USERS.filter(u=>u.l>=day0).length,wk=USERS.filter(u=>u.l>=now-7*864e5).length,pl=USERS.filter(u=>u.p).length;
+$('ustats').innerHTML=[['u_total',USERS.length],['u_play',pl],['u_today',tod],['u_week',wk]].map(([k,v])=>'<div><b>'+v+'</b><span>'+t(k)+'</span></div>').join('');
+$('ulist').innerHTML=USERS.length?'<div class="utb">'+USERS.map((u,i)=>'<div class="ur"><div class="un"><b>'+(i+1)+'. '+esc(u.n||'—')+'</b><span>'+esc(u.email)+'</span></div><div class="um"><span>🆕 '+fd(u.f)+'</span><span>🕒 '+ft(u.l)+'</span><span>🔁 '+(u.c||0)+'</span>'+(u.p?'<span class="upl">▶ Google Play</span>':'<span class="uwb">🌐 '+t('u_web')+'</span>')+'</div></div>').join('')+'</div>':'<div class="hint" style="text-align:center;padding:16px">'+t('u_none')+'</div>'}
+function exportUsers(){if(!USERS.length)return;const loc='en-GB',q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';const rows=[[t('u_name'),t('u_email'),t('u_first'),t('u_last'),t('u_count'),t('u_src')]].concat(USERS.map(u=>[u.n||'',u.email,u.f?new Date(u.f).toLocaleString(loc):'',u.l?new Date(u.l).toLocaleString(loc):'',u.c||0,u.p?'Google Play':t('u_web')]));
 const blob=new Blob(['﻿'+rows.map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='horas_users_'+new Date().toISOString().slice(0,10)+'.csv';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
 
 /* ---------- shift system, hours, quick rules, home ---------- */
@@ -1400,6 +1433,136 @@ function homeNew(){$('home').classList.remove('on');document.body.classList.remo
 function homeOld(){const h=$('hold');h.style.display=h.style.display=='none'?'grid':'none'}
 function homeArc(){$('home').classList.remove('on');document.body.classList.remove('homeon');showTab('a');try{renderArc()}catch(e){}}
 function homeDev(){$('home').classList.remove('on');document.body.classList.remove('homeon');showTab('n');const r=$('rfile');try{r.scrollIntoView({block:'center'})}catch(e){}r.click()}
+/* ---------- smart swap / off finder (phase 1) ---------- */
+const SWX={ar:{
+sw_title:'تبديل / اوف',sw_to:'بدّل لـ {0}',sw_off:'🏖 عايز اوف',sw_work:'💼 يشتغل اليوم ده',sw_man:'✏️ تعديل يدوي',
+sw_best:'أفضل الاختيارات (مترتبة بالأنسب)',sw_none:'مفيش حد ينفع من غير ما يكسر الضوابط. جرّب اختيار تاني أو عدّل يدوي.',
+sw_rej:'مش متاحين ({0}) — اضغط تشوف السبب',sw_apply:'تطبيق',sw_done:'✅ تم: {0}',sw_undo:'↩ تراجع',sw_undone:'↩ تم التراجع',
+sw_log:'📜 سجل التبديلات ({0})',sw_nolog:'لسه مفيش تبديلات الشهر ده',sw_al:'ده يوم إجازة — عدّله يدوي لو عايز تلغيه.',
+sw_drop:'اوف من غير بديل — اليوم فيه زيادة ({0} بدل {1})',sw_add:'يغطي نقص في {0} ({1} من {2})',sw_chain:'🔗 تبديل ثلاثي',
+sw_pay:'↔ يعوّض يوم {0}',sw_nopay:'من غير تعويض',sw_fit:'توافق {0}%',sw_day:'يوم {0}',sw_busy:'جاري البحث…',
+sw_clr:'مسح السجل',sw_cur:'دلوقتي',
+f_al:'{0}: عنده إجازة',f_lock:'{0}: الخانة دي مثبتة بطلب',f_pref_keep:'{0}: طالب الشفت ده',f_pref_off:'{0}: طالب اوف اليوم ده',
+f_pref_sh:'{0}: طالب شفت تاني اليوم ده',f_only:'{0}: بيشتغل {1} بس',f_nd:'{0}: هيبقى داي بعد نايت',f_mc:'{0}: هيعدّي {1} أيام شغل متواصلة',
+f_mo:'{0}: هيعدّي {1} أيام راحة متواصلة',f_mx:'{0}: هيعدّي أقصى عدد شفتات ({1})',f_mn:'{0}: هيقل عن أقل عدد شفتات ({1})',f_cn:'شفت {0} هيفضل من غير CN',
+p_keep:'عدد الشفتات زي ما هو للكل',p_fair:'{0}: أقرب للمتوسط ({1} شفت)',p_nfair:'{0}: النايتات أعدل ({1})',p_hrs:'{0}: أقرب للساعات المطلوبة ({1} س)',
+p_iso:'{0}: أيام متقطعة أقل',c_tot:'{0}: الشفتات {1} ← {2}',c_n:'{0}: النايتات {1} ← {2}',c_hrs:'{0}: {1} س ← {2} س',c_iso:'{0}: يوم شغل لوحده بين اوفات'},
+en:{
+sw_title:'Swap / Day off',sw_to:'Swap to {0}',sw_off:'🏖 Wants day off',sw_work:'💼 Work this day',sw_man:'✏️ Manual edit',
+sw_best:'Best options (ranked)',sw_none:'Nobody fits without breaking the rules. Try another option or edit manually.',
+sw_rej:'Not available ({0}) — tap to see why',sw_apply:'Apply',sw_done:'✅ Done: {0}',sw_undo:'↩ Undo',sw_undone:'↩ Undone',
+sw_log:'📜 Swap history ({0})',sw_nolog:'No swaps this month yet',sw_al:'This is a leave day — edit manually to cancel it.',
+sw_drop:'Off without replacement — day is overstaffed ({0} vs {1})',sw_add:'Covers a shortage on {0} ({1} of {2})',sw_chain:'🔗 3-way swap',
+sw_pay:'↔ pays back day {0}',sw_nopay:'no pay-back',sw_fit:'Fit {0}%',sw_day:'Day {0}',sw_busy:'Searching…',
+sw_clr:'Clear history',sw_cur:'now',
+f_al:'{0}: on leave',f_lock:'{0}: this cell is a fixed request',f_pref_keep:'{0}: requested this shift',f_pref_off:'{0}: requested this day off',
+f_pref_sh:'{0}: requested another shift that day',f_only:'{0}: works {1} only',f_nd:'{0}: would get Day after Night',f_mc:'{0}: would exceed {1} consecutive work days',
+f_mo:'{0}: would exceed {1} consecutive days off',f_mx:'{0}: would exceed max shifts ({1})',f_mn:'{0}: would drop below min shifts ({1})',f_cn:'{0} shift would have no CN',
+p_keep:'Everyone keeps the same number of shifts',p_fair:'{0}: closer to average ({1} shifts)',p_nfair:'{0}: fairer nights ({1})',p_hrs:'{0}: closer to required hours ({1} h)',
+p_iso:'{0}: fewer broken days',c_tot:'{0}: shifts {1} → {2}',c_n:'{0}: nights {1} → {2}',c_hrs:'{0}: {1} h → {2} h',c_iso:'{0}: single work day between offs'}};
+const st=(k,...a)=>{let s=(SWX[LANG]||SWX.ar)[k]||SWX.en[k]||k;a.forEach((v,j)=>{s=s.split('{'+j+'}').join(v)});return s};
+let SWSEL=null,SWUNDO=null,SWOPTS=[];
+const swW=v=>v=='D'||v=='N';
+const swCell=(n,d)=>({s:R[n][d]||'',ev:!!(EV[n]&&EV[n][d]),oc:!!(OC[n]&&OC[n][d]),pt:(PT[n]&&PT[n][d])||''});
+const SWOFF={s:'',ev:false,oc:false,pt:''};
+const swK=c=>c.s=='D'?(EON&&c.ev?'E':'D'):c.s;
+const swKL=k=>k=='D'?(EON?'M':'D'):k==''?'OFF':k;
+const swLab=c=>c.s===''?'OFF':c.s=='D'?(EON?(c.ev?'E':'M'):'D'):c.s;
+const swNm=n=>(nurses[n]&&nurses[n].name)||('#'+(n+1));
+const swAct=()=>nurses.map((_,j)=>j).filter(j=>R[j]&&!EXC(j));
+const swNeed=(d,k)=>{const a=EON?(k=='D'?mRA:k=='E'?eRA:nRA):(k=='N'?nRA:dRA);return (a&&+a[d])||0};
+function swLim(n){const p=(typeof P!=='undefined'&&P&&P[n])||{};const g=id=>+($(id)&&$(id).value)||0;return{mc:g('rmxw')||p.mxc||7,mo:g('rmxo')||p.mxo||99,mx:g('shmax'),mn:g('shmin'),only:p.only||''}}
+function swHrs(n,r){let h=0;r.forEach(s=>{if(s=='N')h+=12;else if(s=='D')h+=(EON||MLN[n])?6:12});return h}
+function swStat(n,r){const L=swLim(n);let nd=0,mc=0,mo=0,w=0,o=0,T=0,N=0,iso=0;for(let d=0;d<r.length;d++){const s=r[d];
+if(swW(s)){T++;if(s=='N')N++;w++;o=0;if(w>L.mc)mc++}else if(s===''){o++;w=0;if(o>L.mo)mo++}else{w=0;o=0}
+if(d&&r[d-1]=='N'&&s=='D')nd++;if(swW(s)&&(d==0||!swW(r[d-1]))&&(d==r.length-1||!swW(r[d+1]))&&d>0&&d<r.length-1)iso++}
+return{nd,mc,mo,T,N,iso,H:swHrs(n,r)}}
+function swEval(ch){const by={};ch.forEach(x=>{(by[x.n]=by[x.n]||[]).push(x)});const rows={};
+for(const k in by){const n=+k,r1=R[n].slice(),L=swLim(n),me=SWSEL&&n===SWSEL.i;
+for(const x of by[k]){const cur=R[n][x.d]||'',own=me&&x.d===SWSEL.d;
+if(cur=='AL'||x.c.s=='AL')return{ok:false,fail:st('f_al',swNm(n))};
+if(!own&&((HF[n]&&HF[n][x.d])||(FW[n]&&FW[n][x.d])))return{ok:false,fail:st('f_lock',swNm(n))};
+const pf=!own&&PREF[n]&&PREF[n][x.d];
+if(pf){if(x.c.s===''&&pf===cur)return{ok:false,fail:st('f_pref_keep',swNm(n))};if(x.c.s!==''&&pf!==x.c.s)return{ok:false,fail:st(pf=='OFF'?'f_pref_off':'f_pref_sh',swNm(n))}}
+if(!own&&L.only&&x.c.s&&x.c.s!==L.only)return{ok:false,fail:st('f_only',swNm(n),swKL(L.only))};
+r1[x.d]=x.c.s}
+const a=swStat(n,R[n]),b=swStat(n,r1);rows[n]={a,b};
+if(b.nd>a.nd)return{ok:false,fail:st('f_nd',swNm(n))};
+if(b.mc>a.mc)return{ok:false,fail:st('f_mc',swNm(n),L.mc)};
+if(b.mo>a.mo)return{ok:false,fail:st('f_mo',swNm(n),L.mo)};
+if(L.mx&&b.T>Math.max(L.mx,a.T))return{ok:false,fail:st('f_mx',swNm(n),L.mx)};
+if(L.mn&&b.T<Math.min(L.mn,a.T))return{ok:false,fail:st('f_mn',swNm(n),L.mn)}}
+/* charge-nurse cover on every touched day/shift */
+const ds=[...new Set(ch.map(x=>x.d))],act=swAct();
+for(const d of ds){const after=j=>{const x=ch.find(y=>y.n===j&&y.d===d);return swK(x?x.c:swCell(j,d))};
+for(const k of(EON?['D','E','N']:['D','N'])){const b0=act.filter(j=>CNI[j]&&swK(swCell(j,d))===k).length;if(!b0)continue;
+const b1=act.filter(j=>CNI[j]&&after(j)===k).length;if(b1<1)return{ok:false,fail:st('f_cn',swKL(k))}}}
+/* soft score */
+const T=act.map(j=>swStat(j,R[j])),avgT=T.reduce((s,x)=>s+x.T,0)/(T.length||1),avgN=T.reduce((s,x)=>s+x.N,0)/(T.length||1),hm=(typeof hrsMonth=='function')?hrsMonth():0;
+let pen=0;const pros=[],cons=[];let same=true;
+for(const k in rows){const n=+k,{a,b}=rows[k];if(a.T!==b.T)same=false;
+if(a.T!==b.T){const dd=Math.abs(b.T-avgT)-Math.abs(a.T-avgT);if(dd<0)pros.push(st('p_fair',swNm(n),b.T));else{pen+=10*dd+4;cons.push(st('c_tot',swNm(n),a.T,b.T))}}
+if(a.N!==b.N){const dd=Math.abs(b.N-avgN)-Math.abs(a.N-avgN);if(dd<0)pros.push(st('p_nfair',swNm(n),b.N));else if(dd>0){pen+=5*dd;cons.push(st('c_n',swNm(n),a.N,b.N))}}
+if(hm>0&&a.H!==b.H){const dd=Math.abs(b.H-hm)-Math.abs(a.H-hm);if(dd<0)pros.push(st('p_hrs',swNm(n),b.H));else if(dd>0){pen+=dd/2;cons.push(st('c_hrs',swNm(n),a.H,b.H))}}
+if(b.iso>a.iso){pen+=6*(b.iso-a.iso);cons.push(st('c_iso',swNm(n)))}else if(b.iso<a.iso)pros.push(st('p_iso',swNm(n)))}
+if(same)pros.unshift(st('p_keep'));pen+=Math.max(0,Object.keys(rows).length-2)*7;
+return{ok:true,score:Math.max(5,Math.min(100,Math.round(100-pen))),pros,cons}}
+function swSearch(i,d,mode,tt){const res=[],rej=[],act=swAct(),c0=swCell(i,d);
+const add=(ch,tag)=>{const e=swEval(ch);if(e.ok)res.push(Object.assign({ch,tag},e));return e};
+const payback=(base,cands)=>{let best=null;for(const ch of cands){const e=swEval(base.concat(ch));if(e.ok&&(!best||e.score>best.score))best=Object.assign({ch:base.concat(ch)},e)}return best};
+if(mode=='chg'){const js=act.filter(j=>j!==i&&swK(swCell(j,d))===tt);
+js.forEach(j=>{const e=add([{n:i,d,c:swCell(j,d)},{n:j,d,c:c0}],'dir');if(!e.ok)rej.push({n:j,why:e.fail})});
+if(res.length<3)js.forEach(j=>act.filter(k=>k!==i&&k!==j&&R[k][d]==='').forEach(k=>{const base=[{n:i,d,c:swCell(j,d)},{n:j,d,c:SWOFF},{n:k,d,c:c0}];
+const pb=[];for(let e=0;e<days;e++)if(e!==d&&swW(R[k][e])&&R[j][e]==='')pb.push([{n:j,d:e,c:swCell(k,e)},{n:k,d:e,c:SWOFF}]);
+const b=payback(base,pb);if(b)res.push(Object.assign(b,{tag:'chain'}));else add(base,'chain')}))}
+if(mode=='off'){act.filter(j=>j!==i&&R[j][d]==='').forEach(j=>{const base=[{n:i,d,c:SWOFF},{n:j,d,c:c0}];
+const pb=[];for(let e=0;e<days;e++)if(e!==d&&R[i][e]===''&&swW(R[j][e]))pb.push([{n:i,d:e,c:swCell(j,e)},{n:j,d:e,c:SWOFF}]);
+const b=payback(base,pb);if(b)res.push(Object.assign(b,{tag:'pay'}));const e=add(base,'nopay');if(!b&&!e.ok)rej.push({n:j,why:e.fail})});
+const k=swK(c0),cov=act.filter(j=>swK(swCell(j,d))===k).length,need=swNeed(d,k);if(need&&cov>need)add([{n:i,d,c:SWOFF}],'drop')}
+if(mode=='work'){act.filter(j=>j!==i&&swW(R[j][d])).forEach(j=>{const base=[{n:i,d,c:swCell(j,d)},{n:j,d,c:SWOFF}];
+const pb=[];for(let e=0;e<days;e++)if(e!==d&&swW(R[i][e])&&R[j][e]==='')pb.push([{n:j,d:e,c:swCell(i,e)},{n:i,d:e,c:SWOFF}]);
+const b=payback(base,pb);if(b)res.push(Object.assign(b,{tag:'pay'}));const e=add(base,'nopay');if(!b&&!e.ok)rej.push({n:j,why:e.fail})});
+for(const k of(EON?['D','E','N']:['D','N'])){const cov=act.filter(j=>swK(swCell(j,d))===k).length,need=swNeed(d,k);
+if(need&&cov<need)add([{n:i,d,c:{s:k=='E'?'D':k,ev:k=='E',oc:false,pt:''}}],'add:'+k+':'+cov+':'+need)}}
+const seen=new Set(),out=[];res.sort((a,b)=>b.score-a.score).forEach(r=>{const key=r.ch.map(x=>x.n+'.'+x.d+'.'+x.c.s+x.c.ev).sort().join('|');if(!seen.has(key)){seen.add(key);out.push(r)}});
+return{res:out.slice(0,12),rej}}
+function swDesc(ch){const by={};ch.forEach(x=>{(by[x.n]=by[x.n]||[]).push(x)});
+return Object.keys(by).map(k=>{const n=+k;return '<b>'+swNm(n)+'</b>: '+by[k].sort((a,b)=>a.d-b.d).map(x=>st('sw_day',x.d+1)+' <span class="swk '+swK(swCell(n,x.d))+'">'+swLab(swCell(n,x.d))+'</span>→<span class="swk '+swK(x.c)+'">'+swLab(x.c)+'</span>').join(' · ')}).join('<br>')}
+function swTxt(ch){const by={};ch.forEach(x=>{(by[x.n]=by[x.n]||[]).push(x)});return Object.keys(by).map(k=>swNm(+k)+' '+by[k].map(x=>(x.d+1)+':'+swLab(swCell(+k,x.d))+'→'+swLab(x.c)).join(',')).join(' | ')}
+function swOpen(i,d){if(!R[i])return;SWSEL={i,d};const c=swCell(i,d),wd=new Date(Y,M-1,d+1).toLocaleDateString(LANG=='ar'?'ar-EG':'en-GB',{weekday:'long'});
+$('swhd').innerHTML='<b>'+swNm(i)+'</b>'+(CNI[i]?' <span class="swcn">CN</span>':'')+'<br><small>'+st('sw_day',d+1)+' — '+wd+' · '+st('sw_cur')+': <span class="swk '+swK(c)+'">'+(c.s=='AL'?(LT[i]&&LT[i][d])||'AL':swLab(c))+'</span></small>';
+let m='';if(c.s=='AL')m='<div class="hint">'+st('sw_al')+'</div>';
+else if(swW(c.s)){const k=swK(c);(EON?['D','E','N']:['D','N']).filter(x=>x!==k).forEach(x=>{m+='<button class="swm" data-m="chg" data-t="'+x+'">'+st('sw_to',swKL(x))+'</button>'});m+='<button class="swm" data-m="off">'+st('sw_off')+'</button>'}
+else m='<button class="swm" data-m="work">'+st('sw_work')+'</button>';
+$('swmodes').innerHTML=m;$('swmodes').querySelectorAll('.swm').forEach(b=>b.onclick=()=>swRun(b.dataset.m,b.dataset.t,b));
+const man=(EON?[['D',0,'M'],['D',1,'E'],['N',0,'N']]:[['D',0,MLN[i]?'M':'D'],['N',0,'N']]).concat([['',0,'OFF']]);
+$('swman').innerHTML='<span>'+st('sw_man')+':</span>'+man.map(([s,e,l])=>'<button class="swk '+(s=='D'&&e?'E':s||'OFF')+'" onclick="swSet('+i+','+d+',\''+s+'\','+e+')">'+l+'</button>').join('');
+$('swres').innerHTML='';swLogShow();$('swmodal').classList.add('on');
+const f=$('swmodes').querySelector('.swm');if(f)swRun(f.dataset.m,f.dataset.t,f)}
+function swClose(){$('swmodal').classList.remove('on');SWSEL=null}
+function swRun(mode,tt,btn){$('swmodes').querySelectorAll('.swm').forEach(b=>b.classList.toggle('on',b===btn));$('swres').innerHTML='<div class="hint">'+st('sw_busy')+'</div>';
+setTimeout(()=>{const{i,d}=SWSEL;const{res,rej}=swSearch(i,d,mode,tt);SWOPTS=res;let h='';
+if(res.length){h+='<div class="swsub">'+st('sw_best')+'</div>';h+=res.map((r,k)=>{const sc=r.score,cl=sc>=85?'g':sc>=65?'a':'r';let tag='';
+if(r.tag=='chain')tag=st('sw_chain');else if(r.tag=='pay'){const e=r.ch.find(x=>x.d!==d);tag=e?st('sw_pay',e.d+1):''}else if(r.tag=='nopay')tag=st('sw_nopay');else if(r.tag=='drop'){const kk=swK(swCell(i,d));tag=st('sw_drop',swAct().filter(j=>swK(swCell(j,d))===kk).length,swNeed(d,kk))}else if(String(r.tag).startsWith('add:')){const[,kk,cv,nd]=r.tag.split(':');tag=st('sw_add',swKL(kk),cv,nd)}
+return '<div class="swo"><div class="swot"><span class="swsc '+cl+'">'+st('sw_fit',sc)+'</span>'+(tag?'<span class="swtag">'+tag+'</span>':'')+'</div><div class="swch">'+swDesc(r.ch)+'</div>'+
+(r.pros.length?'<div class="swp">'+r.pros.slice(0,3).map(x=>'✓ '+x).join('<br>')+'</div>':'')+(r.cons.length?'<div class="swc">'+r.cons.slice(0,3).map(x=>'⚠ '+x).join('<br>')+'</div>':'')+
+'<button class="swa" onclick="swApply('+k+')">'+st('sw_apply')+'</button></div>'}).join('')}
+else h+='<div class="wbox warnc" style="margin:8px 0">'+st('sw_none')+'</div>';
+if(rej.length)h+='<details class="swrej"><summary>'+st('sw_rej',rej.length)+'</summary>'+rej.map(r=>'<div>✗ '+r.why+'</div>').join('')+'</details>';
+$('swres').innerHTML=h},30)}
+function swPut(n,d,c){R[n][d]=c.s;if(!EV[n])EV[n]=Array(days).fill(false);EV[n][d]=!!c.ev;if(!OC[n])OC[n]=Array(days).fill(false);OC[n][d]=!!(c.oc&&swW(c.s));if(c.pt||(PT[n]&&PT[n][d])){if(!PT[n])PT[n]=Array(days).fill('');PT[n][d]=c.pt||''}}
+function swApply(k){const r=SWOPTS[k];if(!r)return;const snap=r.ch.map(x=>({n:x.n,d:x.d,c:swCell(x.n,x.d)})),txt=swTxt(r.ch);
+const who=[...new Set(r.ch.map(x=>swNm(x.n)))].join(' ↔ ');r.ch.forEach(x=>swPut(x.n,x.d,x.c));SWUNDO=snap;swLog(txt);render();saveState();swClose();swToast(st('sw_done',who),true)}
+function swSet(i,d,s,e){const snap=[{n:i,d,c:swCell(i,d)}];swPut(i,d,{s,ev:!!e,oc:false,pt:''});if(PT[i])PT[i][d]='';SWUNDO=snap;if(!BASEX&&typeof assignOC=='function')assignOC();render();saveState();swClose()}
+function swUndo(){if(!SWUNDO)return;SWUNDO.forEach(x=>swPut(x.n,x.d,x.c));SWUNDO=null;swLog('↩');render();saveState();swToast(st('sw_undone'),false)}
+function swToast(msg,undo){let t0=$('swtoast');t0.innerHTML='<span>'+msg+'</span>'+(undo?'<button onclick="swUndo()">'+st('sw_undo')+'</button>':'');t0.classList.add('on');clearTimeout(t0._t);t0._t=setTimeout(()=>t0.classList.remove('on'),9000)}
+const SWLK='nsl_swlog_v1';
+function swLogAll(){try{return JSON.parse(localStorage.getItem(SWLK)||'[]')}catch(e){return[]}}
+function swLog(txt){const a=swLogAll();a.unshift({ts:Date.now(),ym:Y+'-'+M,txt});try{localStorage.setItem(SWLK,JSON.stringify(a.slice(0,200)))}catch(e){}}
+function swLogShow(){const a=swLogAll().filter(x=>x.ym===Y+'-'+M),loc=LANG=='ar'?'ar-EG':'en-GB';
+$('swlog').innerHTML='<summary>'+st('sw_log',a.length)+'</summary>'+(a.length?a.slice(0,30).map(x=>'<div><small>'+new Date(x.ts).toLocaleString(loc,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</small> '+String(x.txt).replace(/</g,'&lt;')+'</div>').join('')+'<button class="swclr" onclick="swLogClr()">'+st('sw_clr')+'</button>':'<div class="hint">'+st('sw_nolog')+'</div>')}
+function swLogClr(){const a=swLogAll().filter(x=>x.ym!==Y+'-'+M);try{localStorage.setItem(SWLK,JSON.stringify(a))}catch(e){}swLogShow()}
+
 /* ---------- saved rosters archive ---------- */
 const ARKEY='nsl_archive_v1';
 function arcList(){try{return JSON.parse(localStorage.getItem(ARKEY)||'[]')}catch(e){return[]}}
